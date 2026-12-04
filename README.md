@@ -19,7 +19,6 @@ The Nautilus repositories are being prepared for release and will appear here so
 | Project | What it is | Status |
 | --- | --- | --- |
 | [MPVUI][mpvui] | A SwiftUI video player backed by mpv. This fork of [LePips/MPVUI][mpvui-upstream] builds it under the LGPL for the App Store. | Public |
-| [PyGlyph][pyglyph] | A 3D ASCII model renderer in Python with real-time rotation and shading. | Public |
 | Nautilus for iPhone | Films, shows and music from your own Jellyfin server, with media requests and Watch Together. | Coming soon |
 | Nautilus plugin | A Jellyfin server plugin with a matching web skin. | Coming soon |
 | Nautilus music server | A self-hosted music server. | Coming soon |
@@ -46,4 +45,3 @@ If my projects are useful to you, you can support them through GitHub Sponsors. 
 
 [mpvui]: https://github.com/rseiber/MPVUI
 [mpvui-upstream]: https://github.com/LePips/MPVUI
-[pyglyph]: https://github.com/rseiber/PyGlyph
